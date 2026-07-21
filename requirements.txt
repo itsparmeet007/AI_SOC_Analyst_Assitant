@@ -1,0 +1,13 @@
+streamlit>=1.36.0
+langgraph>=0.1.5
+langchain>=0.2.5
+langchain-google-genai>=1.0.6
+google-generativeai>=0.7.0
+pandas>=2.2.0
+plotly>=5.22.0
+reportlab>=4.2.0
+python-dotenv>=1.0.1
+openpyxl>=3.1.2
+matplotlib>=3.9.0
+networkx>=3.3
+pydantic>=2.7.0

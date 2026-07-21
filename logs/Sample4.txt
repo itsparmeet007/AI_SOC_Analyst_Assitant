@@ -1,0 +1,32 @@
+From: Microsoft Security <security-alert@microsoft-secure-login.com>
+To: employee@company.com
+Subject: Urgent: Unusual Sign-in Activity Detected
+
+Dear Employee,
+
+We detected multiple failed login attempts on your Microsoft 365 account from an unknown location.
+
+To prevent your account from being permanently locked, you must verify your identity within the next 30 minutes.
+
+Click the secure verification link below:
+
+https://microsoft-secure-login.com/verify-account
+
+Failure to verify your account immediately may result in:
+- Temporary account suspension
+- Loss of access to Outlook and Teams
+- Deletion of recent email activity
+
+If you did not initiate this activity, please verify your account immediately.
+
+Thank you,
+Microsoft Security Team
+
+--------------------------------------------------
+Received: from 185.234.218.56
+SPF: Fail
+DKIM: None
+DMARC: Fail
+Reply-To: support@ms-login-security.com
+Attachments:
+- Login_Verification_Form.zip

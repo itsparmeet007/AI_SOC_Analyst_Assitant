@@ -1,0 +1,64 @@
+From: Microsoft 365 Security <security@microsoft-verify-login.net>
+To: john.doe@company.com
+Subject: [CRITICAL] Your Microsoft 365 Account Has Been Compromised
+
+Priority: High
+Importance: Urgent
+
+Dear User,
+
+Our automated security systems detected multiple successful logins to your Microsoft 365 account from the following locations:
+
+- Moscow, Russia
+- Beijing, China
+- Lagos, Nigeria
+
+To prevent permanent suspension of your account, you must verify your identity within 15 minutes.
+
+Failure to verify will result in:
+- Permanent account suspension
+- Loss of access to Outlook, Teams, and OneDrive
+- Deletion of all mailbox contents
+
+Verify immediately:
+
+https://login.microsoft-secure-verification.net/office365/authentication
+
+If you did not perform these actions, download and run the attached Security Verification Tool.
+
+Attachment:
+Microsoft_Security_Update.exe
+
+--------------------------------------------------
+
+Received: from 45.142.214.88
+X-Originating-IP: 185.225.73.55
+SPF: FAIL
+DKIM: NONE
+DMARC: FAIL
+
+Reply-To: admin@office365-security-support.net
+
+Authentication-Results:
+spf=fail
+dkim=none
+dmarc=fail
+
+URLs Found:
+https://login.microsoft-secure-verification.net/office365/authentication
+
+Hashes:
+MD5: 44d88612fea8a8f36de82e1278abb02f
+SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Indicators of Compromise:
+- Executable attachment (.exe)
+- Credential harvesting URL
+- Suspicious Reply-To address
+- Failed SPF authentication
+- Missing DKIM signature
+- Failed DMARC validation
+- High urgency language
+- Multiple foreign login claims
+- Social engineering
+- Malicious executable

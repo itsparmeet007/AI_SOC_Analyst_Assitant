@@ -1,0 +1,16 @@
+2023-10-10 08:00:01, Information, Microsoft-Windows-Security-Auditing, EventID 4624, An account was successfully logged on. Account Name: jsmith, Source Network Address: 10.0.0.22
+2023-10-10 08:15:23, Information, Microsoft-Windows-Security-Auditing, EventID 4625, An account failed to log on. Account Name: administrator, Source Network Address: 203.0.113.55
+2023-10-10 08:15:26, Information, Microsoft-Windows-Security-Auditing, EventID 4625, An account failed to log on. Account Name: administrator, Source Network Address: 203.0.113.55
+2023-10-10 08:15:29, Information, Microsoft-Windows-Security-Auditing, EventID 4625, An account failed to log on. Account Name: administrator, Source Network Address: 203.0.113.55
+2023-10-10 08:15:32, Information, Microsoft-Windows-Security-Auditing, EventID 4625, An account failed to log on. Account Name: administrator, Source Network Address: 203.0.113.55
+2023-10-10 08:15:35, Information, Microsoft-Windows-Security-Auditing, EventID 4625, An account failed to log on. Account Name: administrator, Source Network Address: 203.0.113.55
+2023-10-10 08:20:00, Information, Microsoft-Windows-Security-Auditing, EventID 4672, Special privileges assigned to new logon. Account Name: svc_backup, Source Network Address: 10.0.0.31
+2023-10-10 08:30:00, Information, Microsoft-Windows-Security-Auditing, EventID 4720, A user account was created. Account Name: temp_support, Source Network Address: 10.0.0.5
+2023-10-10 08:31:00, Information, Microsoft-Windows-Security-Auditing, EventID 4732, A member was added to a security-enabled local group. Account Name: temp_support, Source Network Address: 10.0.0.5
+2023-10-10 08:45:00, Warning, Microsoft-Windows-Security-Auditing, EventID 1102, The audit log was cleared. Account Name: unknown, Source Network Address: 192.0.2.150
+2023-10-10 09:00:00, Information, Microsoft-Windows-Security-Auditing, EventID 4624, An account was successfully logged on. Account Name: backup_svc, Source Network Address: 10.0.0.31
+Oct 10 09:10:00 fw01 kernel: IN=eth0 OUT= SRC=203.0.113.55 DST=10.0.0.5 PROTO=TCP SPT=44521 DPT=3389 ACTION=BLOCK
+Oct 10 09:10:05 fw01 kernel: IN=eth0 OUT= SRC=203.0.113.55 DST=10.0.0.5 PROTO=TCP SPT=44522 DPT=3389 ACTION=BLOCK
+Oct 10 09:10:10 fw01 kernel: IN=eth0 OUT= SRC=192.0.2.150 DST=10.0.0.5 PROTO=TCP SPT=51000 DPT=445 ACTION=BLOCK
+Oct 10 09:10:15 fw01 kernel: IN=eth0 OUT= SRC=10.0.0.22 DST=8.8.8.8 PROTO=UDP SPT=53000 DPT=53 ACTION=ALLOW
+Oct 10 09:10:20 fw01 kernel: IN=eth0 OUT= SRC=192.0.2.150 DST=10.0.0.10 PROTO=TCP SPT=51010 DPT=22 ACTION=BLOCK
