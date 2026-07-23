@@ -6,7 +6,7 @@ Built with **LangGraph** (ReAct agent), **Google Gemini 2.5 Flash**, and **Pytho
 
 ---
 
-## 📖 Project Description
+## 📖 Project Descriptionfggfg f
 
 Security teams are flooded with raw logs from firewalls, servers, and applications. This project automates the first-pass triage a SOC analyst would normally do manually: parsing heterogeneous log formats, scoring overall threat severity, mapping observed behavior to known adversary techniques (MITRE ATT&CK), and recommending concrete remediation steps — then packaging it all into a shareable PDF report.
 
